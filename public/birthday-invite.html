@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Invite Project - Sagar</title>
+    <meta name="description" content="Check out Sagar's interactive birthday invitation project with modern design and engaging elements.">
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="../index.html">Sagar</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero Section -->
+    <section class="project-hero">
+        <div class="container">
+            <div class="project-hero-content">
+                <h1 class="project-title">Birthday Invite Project</h1>
+                <p class="project-subtitle">An interactive birthday invitation with modern design</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content-page">
+        <div class="container">
+            <div class="project-details">
+                <div class="birthday-invite">
+                    <div class="invite-header">
+                        <h1>🎉 It's My Birthday! 🎉</h1>
+                        <h2>On the 12th May</h2>
+                        <p class="invite-subtitle">You're invited to celebrate with me!</p>
+                    </div>
+
+                    <div class="invite-image">
+                        <img src="https://raw.githubusercontent.com/appbrewery/webdev/main/birthday-cake3.4.jpeg"
+                             alt="purple birthday cake with candles" />
+                    </div>
+
+                    <div class="invite-details">
+                        <div class="detail-section">
+                            <h3><i class="fas fa-gift"></i> What to bring:</h3>
+                            <ul class="bring-list">
+                                <li><i class="fas fa-circle"></i> Balloons (I love balloons)</li>
+                                <li><i class="fas fa-circle"></i> Cake (I'm really good at eating)</li>
+                                <li><i class="fas fa-circle"></i> An appetite (There will be lots of food)</li>
+                            </ul>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3><i class="fas fa-map-marker-alt"></i> This is where you need to go:</h3>
+                            <div class="location-info">
+                                <p>Join us at the celebration venue!</p>
+                                <a href="https://www.google.com/maps/@35.7040744,139.5577317,3a,75y,289.6h,87.01t,0.72r/data=!3m6!1e1!3m4!1sgT28ssf0BB2LxZ63JNcL1w!2e0!7i13312!8i6656" 
+                                   class="btn btn-primary map-link" target="_blank">
+                                    <i class="fas fa-map"></i> View on Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h3><i class="fas fa-clock"></i> Event Details:</h3>
+                            <div class="event-info">
+                                <div class="info-item">
+                                    <strong>Date:</strong> May 12th, 2024
+                                </div>
+                                <div class="info-item">
+                                    <strong>Time:</strong> 7:00 PM onwards
+                                </div>
+                                <div class="info-item">
+                                    <strong>Dress Code:</strong> Casual & Fun
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rsvp-section">
+                        <h3><i class="fas fa-envelope"></i> RSVP</h3>
+                        <p>Please let me know if you can make it!</p>
+                        <div class="rsvp-buttons">
+                            <button class="btn btn-primary" onclick="rsvp('yes')">
+                                <i class="fas fa-check"></i> I'll be there!
+                            </button>
+                            <button class="btn btn-secondary" onclick="rsvp('no')">
+                                <i class="fas fa-times"></i> Can't make it
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-back">
+                    <a href="../index.html" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Portfolio
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Sagar</h3>
+                    <p>Web Developer & UI/UX Designer</p>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/sagar-shah-389980319/" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/Sagarshahas" class="social-link" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.behance.net/shubhamsah6" class="social-link" target="_blank"><i class="fab fa-behance"></i></a>
+                    <a href="https://www.instagram.com/figmaflux/" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sagar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script>
+        function rsvp(response) {
+            if (response === 'yes') {
+                alert('🎉 Awesome! I can\'t wait to celebrate with you! 🎉');
+            } else {
+                alert('No worries! Maybe next time. Thanks for letting me know!');
+            }
+        }
+    </script>
+</body>
+</html>
